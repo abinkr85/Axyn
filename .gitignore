@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build Outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Local Environment & Secrets
+.env
+.env.local
+*.pem
+
+# Databases & Runtime Data
+data/
+*.db
+*.db-journal
+
+# Local Model Files
+models/
+*.bin
+*.onnx
+*.gguf
+
+# Logs
+logs/
+*.log
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

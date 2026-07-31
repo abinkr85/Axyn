@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "policies": {
+    "autoApprovedTools": [
+      "file_read",
+      "dir_list",
+      "git_status",
+      "git_diff"
+    ],
+    "hitlRequiredTools": [
+      "terminal_execute",
+      "file_write",
+      "file_delete",
+      "git_commit",
+      "git_push"
+    ],
+    "blacklistedCommands": [
+      "rm -rf /",
+      "mkfs",
+      "dd if=/dev/zero",
+      ":(){ :|:& };:"
+    ]
+  }
+}

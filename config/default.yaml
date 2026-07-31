@@ -1,0 +1,21 @@
+app:
+  name: "Local AI Coding Agent"
+  version: "1.0.0"
+
+agent:
+  maxExecutionSteps: 25
+  contextTokenLimit: 32768
+  temperature: 0.2
+
+security:
+  sandboxEnabled: true
+  hitlEnabled: true
+
+rag:
+  chunkSizeLines: 50
+  topK: 5
+  rerankEnabled: true
+
+memory:
+  shortTermMaxMessages: 30
+  longTermSemanticTopK: 3
